@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ראדאר</title>
+    <link>https://yiftahgeffen.github.io/podcast-rso6wqxfxs/</link>
+    <atom:link href="https://yiftahgeffen.github.io/podcast-rso6wqxfxs/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>he</language>
+    <description>פרק שבועי פרטי ליפתח: מה התחדש בעולמות שהוא מלמד, ומה מזה משנה משהו בחדר.</description>
+    <itunes:author>יפתח גפן</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+    <itunes:new-feed-url>https://yiftahgeffen.github.io/podcast-rso6wqxfxs/feed.xml</itunes:new-feed-url>
+    <item>
+      <title>פרק 4 · המכונה הוכיחה, השוק לא האמין</title>
+      <description><![CDATA[<p>16–23 בנובמבר. מכונה הוכיחה, השוק לא האמין: אנתרופיק בהנפקה הגדולה בהיסטוריה, ויום אחרי, חוקר שלה וקלוד מציגים הוכחה להשערת רימן שמחשב בדק ואף אדם עוד לא מבין. OpenAI משחררת את ג'י פי טי 6.2 אסטרה וכותבת שהוא עוזר לבנות את המודל הבא, ואלטמן מזהיר בדילבוק. נבידיה עם רבעון שיא, ובכל זאת צונחת. גוגל, הסוכנים של מיקרוסופט שמצטרפים לצוותים, והמס שטראמפ מאיים בו.</p>
+<p>מקורות:</p>
+<ul>
+<li><a href="https://www.cnbc.com/investingclub/2026/11/20/ai-rout-wipes-out-nasdaqs-2026-gains-alphabet-is-a-tech-bright-spot.html">הירידה בבורסה (20.11)</a></li>
+<li><a href="https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html">אנתרופיק: ההנפקה (18.11)</a></li>
+<li><a href="https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/">השערת רימן וקלוד (20.11 ואילך)</a></li>
+<li><a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol">OpenAI: מסמך הבטיחות של GPT-6.2 (17.11)</a></li>
+<li><a href="https://finance.yahoo.com/markets/article/openai-ceo-sam-altman-on-potential-ipo-we-plan-to-be-public-184333485.html">אלטמן בדילבוק (18.11)</a></li>
+<li><a href="https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit">נבידיה: התוצאות והדירקטוריון (17.11)</a></li>
+<li><a href="https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460">נבידיה: חקירת ה-SEC (Reuters)</a></li>
+<li><a href="https://9to5google.com/2026/11/18/gemini-4-neon-announcement/">גוגל: Gemini 4 Neon (18.11)</a></li>
+<li><a href="https://uctoday.com/microsoft-ignite-2026-day-1-agents-teams-roundup">מיקרוסופט: Ignite, סוכנים בטימס (17.11)</a></li>
+<li><a href="https://www.nbcnews.com/business/corporations/trump-data-centers-overseas-penalties-rcna610445">טראמפ: מס על מרכזי נתונים בחו"ל (20.11)</a></li>
+</ul>]]></description>
+      <enclosure url="https://yiftahgeffen.github.io/podcast-rso6wqxfxs/radar-ep04-2026-11-23.mp3" length="9958338" type="audio/mpeg"/>
+      <guid isPermaLink="false">radar-ep04-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 13:58:26 +0200</pubDate>
+      <itunes:duration>0:10:22</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>פרק 3 · לבינה המלאכותית הגיע חשבון</title>
+      <description><![CDATA[<p>2–9 בנובמבר. לבינה המלאכותית הגיע חשבון: ירידה של כשלושה טריליון דולר בוול סטריט, ואפל וגולדמן זאקס מקצצות בתקציבי AI. אנתרופיק לפני ההנפקה, עם משפט אחד במסמך שכדאי לעצור עליו. OpenAI מגייסת פחות מתוכנן, ומערכת שלה מצאה 948 חולשות בלינוקס. CrowdStrike מוכרת מנעולים לסוכנים, ומה קורה בוושינגטון.</p>
+<p>מקורות:</p>
+<ul>
+<li><a href="https://ca.finance.yahoo.com/news/ai-stocks-climb-trillions-wiped-150450437.html">הירידה בבורסה (5.11)</a></li>
+<li><a href="https://www.investing.com/news/stock-market-news/apple-cuts-employee-ai-budgets-in-costcontrol-push-bloomberg-news-reports-5001149">אפל מקצצת תקציבי AI (Reuters/Bloomberg)</a></li>
+<li><a href="https://aiweekly.co/alerts/anthropic-sec-filing-warns-rsi-threshold-may-be-imminent">אנתרופיק: המסמך המתוקן (2.11)</a></li>
+<li><a href="https://gvwire.com/2026/11/06/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports/">OpenAI: הגיוס (6.11)</a></li>
+<li><a href="https://www.csoonline.com/article/4245265/openai-built-an-ai-pipeline-to-find-exploit-and-patch-linux-flaws.html">OpenAI: 948 חולשות בלינוקס (4.11)</a></li>
+<li><a href="https://securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode">CrowdStrike</a></li>
+<li><a href="https://www.pbs.org/newshour/politics/staff-at-u-s-center-for-ai-safety-are-reporting-to-the-white-house-raising-independence-concerns">AP: גוף הבטיחות האמריקאי (8.11)</a></li>
+</ul>]]></description>
+      <enclosure url="https://yiftahgeffen.github.io/podcast-rso6wqxfxs/radar-ep03-2026-11-09.mp3" length="8133110" type="audio/mpeg"/>
+      <guid isPermaLink="false">radar-ep03-2026-11-09</guid>
+      <pubDate>Mon, 09 Nov 2026 09:09:38 +0200</pubDate>
+      <itunes:duration>0:08:28</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>פרק 2 · האנליסט חתם, הסוכן החליט</title>
+      <description><![CDATA[<p>25 באוקטובר עד 1 בנובמבר. מחקר של אנתרופיק: 50 אנליסטים הלכו ברוב הבחירות אחרי העדפה שהושתלה בסוכן, והאמינו שההחלטה שלהם. מגוגל: עריכת מצגת שלמה ב-Slides, עריכת קבצים בתוך Gemini, ומקורות לכל תא ב-Sheets. ממיקרוסופט: מצגת חדשה בסגנון של מצגת קיימת, ולוח הזמנים של נובמבר ל-Skills ול-Autopilot.</p>
+<p>מקורות:</p>
+<ul>
+<li><a href="https://www.anthropic.com/research/agents-judgment-calls">Anthropic: How AI agents shape experts' judgment calls (27.10)</a></li>
+<li><a href="http://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html">Gemini ב-Slides: עריכת מצגת שלמה (29.10)</a></li>
+<li><a href="http://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html">קבצים באפליקציית Gemini (29.10)</a></li>
+<li><a href="http://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html">Fill with Gemini: מקורות לכל תא (28.10)</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/">Gemini 4 Carbon (28.10)</a></li>
+<li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Microsoft 365 Copilot Release Notes (27.10)</a></li>
+<li><a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528">What's New in Microsoft Copilot, אוקטובר (30.10)</a></li>
+<li><a href="https://windowsreport.com/openai-now-allows-texting-your-chatgpt-dots-but-messages-arent-end-to-end-encrypted/">Dot בהודעות טקסט (28.10)</a></li>
+</ul>]]></description>
+      <enclosure url="https://yiftahgeffen.github.io/podcast-rso6wqxfxs/radar-ep02-2026-11-01.mp3" length="5841858" type="audio/mpeg"/>
+      <guid isPermaLink="false">radar-ep02-2026-11-01</guid>
+      <pubDate>Sun, 01 Nov 2026 07:43:38 +0200</pubDate>
+      <itunes:duration>0:06:05</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>פרק 1 · הסוכן שמדבר ראשון</title>
+      <description><![CDATA[<p>20–27 באוקטובר. אנתרופיק משיקה את Claude Duet, סוכן שפונה אליך ראשון. OpenAI מוציאה את GPT-6.1 Terra לעבודה המשרדית. ומגוגל: הנוטבוק בתוך Gemini, מתג Review בסטודיו, Docs Live, תרגום ב-Meet ל-63 שפות, וייצוא שיחות Gemini ב-Vault.</p>
+<p>מקורות:</p>
+<ul>
+<li><a href="https://www.macrumors.com/2026/10/21/anthropic-claude-duet/">Claude Duet (21.10)</a></li>
+<li><a href="https://9to5mac.com/2026/10/26/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-1-terra-model/">GPT-6.1 Terra (26.10)</a></li>
+<li><a href="https://workspaceupdates.googleblog.com/2026/10/">Google Workspace Updates, אוקטובר</a></li>
+<li><a href="https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html">Meet, 63 שפות (22.10)</a></li>
+</ul>]]></description>
+      <enclosure url="https://yiftahgeffen.github.io/podcast-rso6wqxfxs/radar-ep01-2026-10-27.mp3" length="3184881" type="audio/mpeg"/>
+      <guid isPermaLink="false">radar-ep01-2026-10-27</guid>
+      <pubDate>Tue, 27 Oct 2026 20:13:29 +0200</pubDate>
+      <itunes:duration>0:03:18</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
